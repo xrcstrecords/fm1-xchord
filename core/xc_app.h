@@ -9,7 +9,7 @@
 #include "xc_synth.h"
 
 #ifndef XC_APP_VER
-#define XC_APP_VER "0.4.3"
+#define XC_APP_VER "0.4.4"
 #endif
 
 enum { XB_OCT_DOWN, XB_OCT_UP, XB_FX, XB_SEL, XB_ENV, XB_LFO, XB_EDIT, XB_GLO, XB_HOME, XB_SAVE, XB_ARP,

@@ -21,14 +21,14 @@
 <body>
 <header>
   <h1>Try FM1-xchord in the browser</h1>
-  <p>The real 0.4.3 firmware, running in <a href="https://github.com/joakimeriksson/fm1-emu">fm1-emu</a> (Joakim Eriksson's FM-1 emulator). Chrome or Edge on a computer works best.</p>
+  <p>The real 0.4.4 firmware, running in <a href="https://github.com/joakimeriksson/fm1-emu">fm1-emu</a> (Joakim Eriksson's FM-1 emulator). Chrome or Edge on a computer works best.</p>
   <p>xchord is a MIDI controller, so it is silent until you give it a sound: press <kbd>FX</kbd> three times (the SOUND page) and turn knob 1 to EPIANO, DUBSTAB or PAD, then play the keys. With Web MIDI allowed, its MIDI reaches your own synths too.
   <a href="./">Manual</a> · <a href="install.html">Install on your FM-1</a> · <a href="https://github.com/xrcstrecords/fm1-xchord/releases/latest">Download</a> · <a href="https://github.com/xrcstrecords/fm1-xchord">Source</a></p>
 </header>
 <iframe id="emu" title="FM-1 emulator running FM1-xchord" allow="midi; autoplay; fullscreen"></iframe>
 <script>
-  const pkg = new URL("fw/xchord-0.4.3.fwsc", location.href).href;
-  const q = new URLSearchParams({ package: pkg, name: "FM1-xchord 0.4.3", embed: "1" });
+  const pkg = new URL("fw/xchord-0.4.4.fwsc", location.href).href;
+  const q = new URLSearchParams({ package: pkg, name: "FM1-xchord 0.4.4", embed: "1" });
   document.getElementById("emu").src = "https://joakimeriksson.github.io/fm1-emu/?" + q;
 </script>
 </body>

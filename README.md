@@ -4,7 +4,7 @@ A chord and scale MIDI controller for the M-VAVE FM-1: every key plays a chord (
 over USB-MIDI and Bluetooth LE MIDI to whatever synth listens. Since 0.4 it has a 16-step sequencer and a small
 preview sound of its own (OFF by default). It comes two ways, built from one shared core:
 
-- **standalone firmware** (`xchord-0.4.3.fwsc`): the whole FM-1 firmware, with its own USB-MIDI and Optimist's
+- **standalone firmware** (`xchord-0.4.4.fwsc`): the whole FM-1 firmware, with its own USB-MIDI and Optimist's
   Bluetooth LE MIDI (peripheral by default, central selectable);
 - **fm1-dock add-on** (`xchord.dock`): a module for [fm1-dock](https://github.com/joakimeriksson/fm1-dock) 1.0.1 or
   later, which sends its MIDI to USB and to the dock's Bluetooth.
@@ -19,7 +19,7 @@ Licence GPL-3.0-only (`LICENSE`): it reuses GPL code (see "Origins").
 
 - **Standalone**: the web installer at https://xrcstrecords.github.io/fm1-xchord/install.html (Chrome or Edge,
   USB data cable), or with the FM-1 on USB `uv run --with mido --with python-rtmidi tools/fm1_install.py
-  xchord-0.4.3.fwsc`. Saves are written only on FM-1 units with the original flash chip (JEDEC 85 60 14);
+  xchord-0.4.4.fwsc`. Saves are written only on FM-1 units with the original flash chip (JEDEC 85 60 14);
   tested on a real FM-1 and in the FM-1 emulator. The way back to the stock firmware is M-VAVE's own updater.
 - **fm1-dock add-on**: install fm1-dock from [its page](https://joakimeriksson.github.io/fm1-dock/), then drop
   `xchord.dock` on that page's console ("Choose .dock…"), or run `tools/dock.py deploy xchord.dock` from the
@@ -286,8 +286,8 @@ one sector no other firmware here writes: AMBx keeps its project at 0xFC000 / 0x
 at or above 0xFC000, stock's USR ends at 0xFBFFF and key_mac is 0xFF000; only Felucca 1.0.3+ (as a boot
 firmware) keeps copy B of its FM6 user patches there (copy A at 0x9F000). 0.1 saved at 0xDE000 / 0xDF000,
 inside the dock's deploy area 1: 0.2 reads a 0.1 save there once (into slot 1) and never writes there. Package
-identity FM-1_8XXYYZZ (AMBx is FM-1_7...). Install it with `uv run --with mido --with python-rtmidi
-tools/fm1_install.py build/xchord-0.4.3.fwsc`.
+identity FM-1_4519XXYYZZ (0.4.4 on; up to 0.4.3 FM-1_8XXYYZZ). Install it with `uv run --with mido --with python-rtmidi
+tools/fm1_install.py build/xchord-0.4.4.fwsc`.
 
 Dock module: copy `dock/` into an fm1-dock checkout as `modules/xchord/`, then `modules/xchord/take.py <path to
 this repository>` copies the core and the glue in; the dock's build makes `build/modules/xchord.dock`; its `tests/emu_test.py`
