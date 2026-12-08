@@ -1,0 +1,14 @@
+{
+ "firmwares": {
+  "xchord": {
+   "name": "FM1-xchord",
+   "version": "0.4.3",
+   "tag": "v0.4.3",
+   "file": "xchord-0.4.3.fwsc",
+   "sha256": "4651481e8a0a22d513f1fa7c9866d68218d8736d1637423e70673e7cca727df8",
+   "size": 609666,
+   "product": "FM-1_8000403",
+   "release": "https://github.com/xrcstrecords/fm1-xchord/releases/tag/v0.4.3"
+  }
+ }
+}

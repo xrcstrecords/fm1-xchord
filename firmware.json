@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "xchord",
+  "name": "FM1-xchord",
+  "author": "XRCST",
+  "license": "GPL-3.0-only",
+  "tagline": "A chord and scale MIDI controller for the M-VAVE FM-1",
+  "description": "FM1-xchord turns the FM-1 into a chord and scale MIDI controller: the keys light the scale, each key plays a chord (with complexity, inversion, octave and sus per key) or a single note, sent over USB MIDI and Bluetooth LE MIDI at once. A 16-step sequencer plays chords and notes with length, velocity and a CC per step; strum, velocity modes, two banks of CC knobs, 16 presets, and a small built-in sound (electric piano, dub stab, pad). Also an fm1-dock add-on.",
+  "tags": ["controller", "midi", "chords", "sequencer"],
+  "install": "https://xrcstrecords.github.io/fm1-xchord/install.html",
+  "site": "https://xrcstrecords.github.io/fm1-xchord/",
+  "source": "https://github.com/xrcstrecords/fm1-xchord",
+  "screenshot": "docs/img/screen.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014"],
+    "features": ["bluetooth-midi", "bluetooth-midi-devices", "velocity"]
+  },
+  "credits": "Platform from AMBx (a fork of Charles Vestal's AMB-1) on Felucca by Leo Kuroshita (Hügelton Instruments); Bluetooth MIDI from Optimist (w0ts); key sensing from Velo; installer from fm1-dock (Joakim Eriksson)."
+}

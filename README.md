@@ -17,8 +17,10 @@ Licence GPL-3.0-only (`LICENSE`): it reuses GPL code (see "Origins").
 
 ## Install
 
-- **Standalone**: with the FM-1 on USB, `uv run --with mido --with python-rtmidi tools/fm1_install.py
-  xchord-0.4.3.fwsc`. The way back to the stock firmware is M-VAVE's own updater.
+- **Standalone**: the web installer at https://xrcstrecords.github.io/fm1-xchord/install.html (Chrome or Edge,
+  USB data cable), or with the FM-1 on USB `uv run --with mido --with python-rtmidi tools/fm1_install.py
+  xchord-0.4.3.fwsc`. Saves are written only on FM-1 units with the original flash chip (JEDEC 85 60 14);
+  tested in the FM-1 emulator so far. The way back to the stock firmware is M-VAVE's own updater.
 - **fm1-dock add-on**: install fm1-dock from [its page](https://joakimeriksson.github.io/fm1-dock/), then drop
   `xchord.dock` on that page's console ("Choose .dock…"), or run `tools/dock.py deploy xchord.dock` from the
   fm1-dock repository. Hold HOME on the FM-1 and pick XCHORD.
@@ -308,6 +310,8 @@ midi(). Deploy with `tools/dock.py deploy build/modules/xchord.dock`.
 | `dock/xchord_module.c` | written for [fm1-dock](https://github.com/joakimeriksson/fm1-dock)'s module API (`hb_module.h`) | GPL-3.0-only |
 | `core/`, `tests/`, `dock/` | FM1-xchord | GPL-3.0-only |
 | `assets/fonts/` | Barlow Semi Condensed, Terminus | SIL OFL 1.1 |
+| `docs/install/fm1install.js`, `ports.js`, `docs/dock.js` | [fm1-dock](https://github.com/joakimeriksson/fm1-dock)'s web installer (Joakim Eriksson), unchanged | GPL-3.0-only |
+| `docs/install/fm1ota.js` | [Felucca](https://github.com/hugelton/Felucca)'s update over WebMIDI (Leo Kuroshita, Hügelton Instruments), as fm1-dock carries it | GPL-3.0-only |
 
 The JieLi AC79 SDK files the packager needs (`uboot.boot`, `cfg_tool.bin`, `eq_cfg_hw.bin`) are read from an SDK
 checkout at build time; none are in this tree.
