@@ -20,7 +20,7 @@ Licence GPL-3.0-only (`LICENSE`): it reuses GPL code (see "Origins").
 - **Standalone**: the web installer at https://xrcstrecords.github.io/fm1-xchord/install.html (Chrome or Edge,
   USB data cable), or with the FM-1 on USB `uv run --with mido --with python-rtmidi tools/fm1_install.py
   xchord-0.4.3.fwsc`. Saves are written only on FM-1 units with the original flash chip (JEDEC 85 60 14);
-  tested in the FM-1 emulator so far. The way back to the stock firmware is M-VAVE's own updater.
+  tested on a real FM-1 and in the FM-1 emulator. The way back to the stock firmware is M-VAVE's own updater.
 - **fm1-dock add-on**: install fm1-dock from [its page](https://joakimeriksson.github.io/fm1-dock/), then drop
   `xchord.dock` on that page's console ("Choose .dock…"), or run `tools/dock.py deploy xchord.dock` from the
   fm1-dock repository. Hold HOME on the FM-1 and pick XCHORD.
