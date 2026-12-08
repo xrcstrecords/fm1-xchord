@@ -1,10 +1,15 @@
 {
   "what": "A chord and scale MIDI controller: every key plays a chord or a note from the scale over USB and Bluetooth MIDI, with a 16-step chord sequencer, strum, CC knobs and a small built-in sound to hear it without a synth.",
   "author": "XRCST",
-  "kinds": ["chords"],
+  "kinds": [
+    "chords"
+  ],
   "play": "https://xrcstrecords.github.io/fm1-xchord/try.html",
   "cheat": "https://xrcstrecords.github.io/fm1-xchord/",
   "image": "docs/img/screen.png",
   "color": "#F2B552",
-  "devices": ["m-vave-fm-1"]
+  "devices": [
+    "m-vave-fm-1"
+  ],
+  "verify": "hub-32eacbd2"
 }
