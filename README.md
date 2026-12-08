@@ -286,7 +286,7 @@ one sector no other firmware here writes: AMBx keeps its project at 0xFC000 / 0x
 at or above 0xFC000, stock's USR ends at 0xFBFFF and key_mac is 0xFF000; only Felucca 1.0.3+ (as a boot
 firmware) keeps copy B of its FM6 user patches there (copy A at 0x9F000). 0.1 saved at 0xDE000 / 0xDF000,
 inside the dock's deploy area 1: 0.2 reads a 0.1 save there once (into slot 1) and never writes there. Package
-identity FM-1_4519XXYYZZ (0.4.4 on; up to 0.4.3 FM-1_8XXYYZZ). Install it with `uv run --with mido --with python-rtmidi
+identity FM-1_451MNNPP (0.4.4 = FM-1_45100404; up to 0.4.3 FM-1_8XXYYZZ). Install it with `uv run --with mido --with python-rtmidi
 tools/fm1_install.py build/xchord-0.4.4.fwsc`.
 
 Dock module: copy `dock/` into an fm1-dock checkout as `modules/xchord/`, then `modules/xchord/take.py <path to
